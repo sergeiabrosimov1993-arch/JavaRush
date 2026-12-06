@@ -1,3 +1,5 @@
+.gigacode
 .idea/
 out/
 *.iml
+.gitignore
